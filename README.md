@@ -1,5 +1,7 @@
 # promo-fill 物料工作流展示站
 
+**线上地址**：https://wanghaoxue1121-web.github.io/promo-fill-20260727/
+
 「promo-fill · 宣传物料模板化生产工作流」的展示网站：从一张模板参考图到可编辑 Figma 设计稿的全自动化流水线。
 
 ## 内容
